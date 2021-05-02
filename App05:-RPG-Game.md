@@ -4,26 +4,19 @@ This app will a create a simple 2D game similar to PacMan where the player moves
 The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
 
 # General Requirements (16 Marks) 
-1. The game must contain the following general features
-2. The player has 3 lives at the start of the game
-3. The player can move “dragon” to destroy using bullets the enemy's dinosaur
-4. The dinosaur can spawn randomly within the game 
-5. The player can score when they destroy the dinosaur.
-6. If the player collide with the dinosaur it would decrease the player’s health
-7. Game has only 1 level.
-8. Objective is to kill all dinosaurs as many as possible. 
+The game must contain the following general features
+1. The player has 10 lives at the start of the game
+2. The player can move “dragon” to destroy using bullets the enemy's dinosaur
+3. The dinosaur can spawn randomly within the game 
+4. The player can score when they destroy the dinosaur.
+5. If the player collide with the dinosaur it would decrease the player’s health
+6. Game has only 1 level.
+7. Objective is to kill all dinosaurs as many as possible and reach the score points 50 to win.
+8. When the player has 0 health, it will end the game. 
 
 #  Extra Features
-By far the simplest game to go for is one where each sprite is simply a single image, and the player controlling the player sprite can only move in 2 or 4 directions.  The following extra features are ranked in order of difficulty.
-1. Player or other Sprite moves in all directions.
-2. Sprites with a single animation
-3. Sprites with one animation for each of 4 directions.
-4. Sprites with unlimited animations.
-5. Firing projectiles or spawning enemies.
-6. Spawning animated enemies.     
-
-PLEASE GET A GAME WORKING WITH SIMPLE SPRITES FIRST AND THEN ADD ONE OR MORE OF THESE EXTENSIONS.
-The majority of the marks > 70% are for a simple working game.
+1. Firing projectiles or spawning enemies. 
+2. Game has splash screen/ menu screen
 
 #  Background/ Theme
 
@@ -69,8 +62,8 @@ The majority of the marks > 70% are for a simple working game.
 *An live demonstration or video example of loosing the game*
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Improvement: Game need more level or difficulty
+2. Improvement: Game need more variety of enemies
+3. Improvement: Need to add animation to the sprites
+4. Improvement: Add retry button when the game ends 
+5. Improvement: Game need 2 or more players 
