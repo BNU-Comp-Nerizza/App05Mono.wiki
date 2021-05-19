@@ -1,19 +1,18 @@
 # Introduction
-This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
+This game is a simple 2D game similar to a space shooter game but the theme was changed into a Dragon and Dinosaur instead. The player moves a character around the screen and kills and enemy to gain a score and win the game.
 
-
-
-The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
+The app was be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
 
 # General Requirements (16 Marks) 
-The game must contain the following general features
-1. The player has 10 lives at the start of the game
-2. The player can move “dragon” to destroy using bullets the enemy's dinosaur
+The game contains the following general features:
+
+1. The player has 5 lives at the start of the game
+2. The player can move “dragon” to destroy the enemy's dinosaur using bullets 
 3. The dinosaur can spawn randomly within the game 
 4. The player can score when they destroy the dinosaur.
 5. If the player collide with the dinosaur it would decrease the player’s health
 6. Game has only 1 level.
-7. Objective is to kill all dinosaurs as many as possible and reach the score points 50 to win.
+7. Objective is to kill all dinosaurs as many as possible and reach the score points 25 to win.
 8. When the player has 0 health, it will end the game. 
 
 #  Extra Features
@@ -21,10 +20,15 @@ The game must contain the following general features
 2. Game has splash screen/ menu screen
 
 #  Background/ Theme
+**Game theme** : Mesozoic era.
 
-1. Game theme would be a mesozoic era, the background would be a combination of nature and sky. 
-2. Game sound effect includes background music and explosion sound effect 
-3. Game style would be 2D game 
+**Game Style**: 2D Game.
+
+**Game Background Image**: A combination of nature(Mountains) and sky. 
+
+**Game Background Music**: [Klee! by PikaSonic](https://www.youtube.com/watch?v=4bdGu7HF0yw&list=LL&index=13)
+
+**Game Background Soundeffect**: Explosion from the Game Drag'n'Boom.
 
 ## Sample Images
 ### Game Background
