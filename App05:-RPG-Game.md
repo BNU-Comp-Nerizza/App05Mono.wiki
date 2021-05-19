@@ -1,6 +1,8 @@
 # Introduction
 This app will a create a simple 2D game similar to PacMan where the player moves a character around the screen eating, picking up or shooting some item, whilst other actors (objects that also move around) hinder or get in the way of the player's character completing their mission.    
 
+
+
 The app must be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
 
 # General Requirements (16 Marks) 
@@ -53,6 +55,36 @@ The game must contain the following general features
 # Game Class Diagram (20 marks)
 *This must be reverse engineered after coding is completed*
 # Game Testing
+## Testing: Black Box
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Add a background image | No data entered | Background image is loaded | Background image is loaded | Pass |
+| 02 | Add a background music | No data entered | Background music is loaded | Background music is loaded | Pass |
+| 03 | Add dragon sprite | No data entered | Dragon sprite is loaded | Dragon sprite is loaded  | Pass |
+| 04 | Move dragon up using W key | Key=W | Dragon moving up | Dragon did not move | Fail |
+| 05 | Move dragon up using W key | Key=W | Dragon moving up | Dragon moving up | Pass |
+| 06 | Move dragon down using S key | Key=S | Dragon moving down | Dragon moving down | Pass |
+| 07 | Move dragon forward using D key | Key=D | Dragon moving forward | Dragon moving forward | Pass |
+| 08 | Move dragon backward using A key | Key=A | Dragon moving backward | Dragon moving backward | Pass |
+| 09 | Add bullet sprite | No date entered | Bullet sprite is loaded | Bullet sprite is loaded | Pass |
+| 10 | Fire bullet | Key= Space Bar | Dragon are firing bullet | Bullets are not loading | Fail |
+| 11 | Fire bullet | Key= Space Bar |  Dragon are firing bullet | Pass |
+| 12 | Add enemy sprite | No data entered | Enemy sprite is loaded | Enemy sprite is loaded | Pass |
+| 13 | Enemy spawning randonly | No data entered | Enemy spawning and moving | Enemy spawning but not moving | Fail |
+| 14 | Enemy spawning randonly | No data entered | Enemy spawning and moving | Enemy spawning and moving | Pass |
+| 15 | Adding Menu Background image | No data entered | Menu background image is loaded | Menu background image is loaded | Pass |
+| 16 | Adding button sprite | No data entered | error message | error message | Pass |
+| 17 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 18 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 19 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 20 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 21 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 22 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 23 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 24 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 25 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 26 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 27 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
