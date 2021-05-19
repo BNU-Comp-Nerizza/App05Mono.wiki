@@ -34,10 +34,10 @@ The game contains the following general features:
 ### Game Background
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/RPG-background.png)
 ### Menu Background
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/SpalshBG.png)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/RPG-Menubackground.png)
 ### Player and Enemy Sprite
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/BlueDragonFlying.png)
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/Pterodactyl.png)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/GreenDragon.png)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/Enemy.png)
 
 # Game Use Case Diagram (20 Marks)
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/App05-UMLDiagram.PNG)
