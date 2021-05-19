@@ -60,7 +60,7 @@ The game contains the following general features:
 13. Collide to dragon - if the enemy dragon collided with the player’s dragon it would decrement the player’s health; if the health is less than 3 the game would end
 
 # Game Class Diagram (20 marks)
-*This must be reverse engineered after coding is completed*
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/App05-ClassDiagram.PNG)
 # Game Testing
 ## Testing: Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
