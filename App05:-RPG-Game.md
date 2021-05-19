@@ -1,5 +1,5 @@
 # Introduction
-This game is a simple 2D game similar to a space shooter game but the theme was changed into a Dragon and Dinosaur instead. The player moves a character around the screen and kills and enemy to gain a score and win the game.
+The [Dragon Vs Dino (DVD)](https://github.com/BNU-Comp-Nerizza/App05Mono) game is a simple 2D game similar to a space shooter game but the theme was changed into a Dragon and Dinosaur instead. The player moves a character around the screen and kills and enemy to gain a score and win the game.
 
 The app was be developed using Visual Studio, C# and [MonoGame](https://www.monogame.net/) for any suitable platform such as Mobile Phone, Tablet, Games Console or Desktop using IOS, Android, Windows, Linux, PS4, XBox.  
 
