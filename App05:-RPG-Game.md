@@ -73,18 +73,18 @@ The game must contain the following general features
 | 13 | Enemy spawning randonly | No data entered | Enemy spawning and moving | Enemy spawning but not moving | Fail |
 | 14 | Enemy spawning randonly | No data entered | Enemy spawning and moving | Enemy spawning and moving | Pass |
 | 15 | Adding Menu Background image | No data entered | Menu background image is loaded | Menu background image is loaded | Pass |
-| 16 | Adding button sprite | No data entered | error message | error message | Pass |
-| 17 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 18 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 19 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 20 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 21 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 22 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 23 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 24 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 25 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 26 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
-| 27 | Enter a invalid mark for a student | No data entered | error message | error message | Pass |
+| 16 | Adding button sprite | No data entered | Button sprite is loaded | Button sprite is loaded | Pass |
+| 17 | Selecting New Game Button | No data entered | The Game State is loaded | The Game State is loaded | Pass |
+| 18 | Selecting Quit Game Button | No data entered | Exit Game | Exit Game | Pass |
+| 19 | Check collision between enemy and dragon | No data entered | Dragon Health is decreasing | No Changes | Fail |
+| 20 | Check collision between enemy and dragon | No data entered | Dragon Health is decreasing | Dragon Health is decreasing | Pass |
+| 21 | Check collision between enemy and bullet | No data entered | Dragon Score is increasing | No Changes | Fail |
+| 22 | Check collision between enemy and bullet | No data entered | Dragon Score is increasing | Dragon Score is increasing | Pass |
+| 23 | Check collision between enemy and dragon | No data entered | Health is 0. Game ended | Health is 0. Game ended | Pass |
+| 24 | Check collision between enemy and dragon | No data entered | Score is 25. Win Game | Score is 25. Win Game | Pass |
+| 25 | Adding Sound Effect for collision | No data entered | Soundeffect is playing | Error Message. Soundeffect is not loading | Fail |
+| 26 | Adding Sound Effect for collision | No data entered | Soundeffect is playing | Soundeffect is playing | Pass |
+| 27 | Adding reload button | No data entered | Reload button is loaded | Reload button is loaded | Pass |
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
