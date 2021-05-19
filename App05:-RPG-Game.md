@@ -39,11 +39,11 @@ The game contains the following general features:
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/GreenDragon.png)
 ### Enemy Sprite
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/Enemy.png)
-### Explosion Sprite
+### Bullet Sprite
 ![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/Content/Bullet.png)
 
 # Game Use Case Diagram (20 Marks)
-![MonoGame](https://github.com/BNU-Comp-Nerizza/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05-Images/App05-UMLDiagram.PNG)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/App05-UMLDiagram(New).png)
 # Use Case Descriptions (20 Marks)
 1. Run the Game - It would load the game menu background and buttons which links to different selections.
 2. Select from menu - The player must select between Start Game option or Exit Game option. 
@@ -93,9 +93,15 @@ The game contains the following general features:
 | 26 | Adding Sound Effect for collision | No data entered | Soundeffect is playing | Soundeffect is playing | Pass |
 | 27 | Adding reload button | No data entered | Reload button is loaded | Reload button is loaded | Pass |
 ## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
 ## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+### Game Start
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Start).png)
+### Game Middle
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Middle).png)
+### Game End (Win)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Win).png)
+### Game End (Lose)
+![MonoGame](https://github.com/BNU-Comp-Nerizza/App05Mono/blob/master/App05Mono/ImagesDocumentation/GameSC(Lose).png)
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*
